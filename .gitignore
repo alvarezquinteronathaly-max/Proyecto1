@@ -1,0 +1,12 @@
+# Dependencias pesadas de Node (¡Esta es la más importante!)
+node_modules/
+
+# Archivos de reportes de cobertura de tus pruebas
+coverage/
+
+# Archivos de configuración con contraseñas o variables secretas
+.env
+
+# Archivos basura del sistema operativo
+.DS_Store
+Thumbs.db

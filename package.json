@@ -1,0 +1,16 @@
+{
+  "name": "tarea-pruebas-jest",
+  "version": "1.0.0",
+  "description": "Pruebas unitarias básicas",
+  "main": "funciones.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "Patricia Paredes",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
